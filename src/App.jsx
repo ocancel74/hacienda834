@@ -1,4 +1,7 @@
+import Maintenance   from './components/Maintenance'
 import Navbar        from './components/Navbar'
+
+const MAINTENANCE = true  // ← cambiar a false para reactivar el sitio
 import Hero          from './components/Hero'
 import TrustStrip    from './components/TrustStrip'
 import Amenities     from './components/Amenities'
@@ -15,6 +18,7 @@ import Admin         from './components/Admin'
 
 export default function App() {
   if (window.location.pathname === '/admin') return <Admin />
+  if (MAINTENANCE) return <Maintenance />
 
   return (
     <div className="font-sans">
